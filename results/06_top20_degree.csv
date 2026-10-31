@@ -1,0 +1,21 @@
+﻿Id,Label,Genres,ReleaseYear,PositiveRatingCount,Community,Degree,Betweenness,ParticipationCoef,CommunitiesTouched
+1136,Monty Python and the Holy Grail (1975),Adventure|Comedy|Fantasy,1975,101,4,99,0.023669299736692996,0.45,4
+1089,Reservoir Dogs (1992),Crime|Mystery|Thriller,1992,106,4,93,0.023360997233609973,0.3674,7
+1265,Groundhog Day (1993),Comedy|Fantasy|Romance,1993,97,4,92,0.010947238609472386,0.4251,5
+2918,Ferris Bueller's Day Off (1986),Comedy,1986,64,2,88,0.03256507682565077,0.5878,5
+1196,Star Wars: Episode V - The Empire Strikes Back (1980),Action|Adventure|Sci-Fi,1980,168,4,86,0.0049711695497116955,0.195,5
+1214,Alien (1979),Horror|Sci-Fi,1979,110,4,83,0.0045945405459454055,0.4085,6
+858,"Godfather, The (1972)",Crime|Drama,1972,158,4,81,0.0069493050694930504,0.3018,5
+4226,Memento (2000),Mystery|Thriller,2000,122,4,81,0.0017198280171982802,0.0722,4
+2959,Fight Club (1999),Action|Crime|Drama|Thriller,1999,179,4,81,0.00425624104256241,0.0719,3
+51662,300 (2007),Action|Fantasy|War|IMAX,2007,38,3,80,0.020367546578675465,0.5491,3
+48516,"Departed, The (2006)",Crime|Drama|Thriller,2006,90,4,79,0.01335533113355331,0.482,3
+1732,"Big Lebowski, The (1998)",Comedy|Crime,1998,70,4,78,0.009147418591474187,0.3955,7
+2762,"Sixth Sense, The (1999)",Drama|Horror|Mystery,1999,125,4,78,0.001294870512948705,0.1213,3
+1291,Indiana Jones and the Last Crusade (1989),Action|Adventure,1989,105,4,77,0.009654034596540345,0.3218,7
+1213,Goodfellas (1990),Crime|Drama,1990,103,4,77,0.0018731460187314602,0.3727,5
+32587,Sin City (2005),Action|Crime|Film-Noir|Mystery|Thriller,2005,53,3,76,0.015341382528413825,0.6053,3
+2997,Being John Malkovich (1999),Comedy|Drama|Fantasy,1999,70,4,76,0.015278472152784722,0.5184,5
+8874,Shaun of the Dead (2004),Comedy|Horror,2004,53,4,76,0.021941972469419726,0.608,6
+1210,Star Wars: Episode VI - Return of the Jedi (1983),Action|Adventure|Sci-Fi,1983,150,4,76,0.004847848548478486,0.1956,5
+6874,Kill Bill: Vol. 1 (2003),Action|Crime|Thriller,2003,88,4,75,0.004847848548478486,0.341,3

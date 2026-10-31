@@ -1,0 +1,21 @@
+﻿Id,Label,Genres,ReleaseYear,PositiveRatingCount,Community,Degree,Betweenness,ParticipationCoef,CommunitiesTouched
+2918,Ferris Bueller's Day Off (1986),Comedy,1986,64,2,88,0.03256507682565077,0.5878,5
+4262,Scarface (1983),Action|Crime|Drama,1983,42,3,69,0.03214011932140119,0.6751,6
+1136,Monty Python and the Holy Grail (1975),Adventure|Comedy|Fantasy,1975,101,4,99,0.023669299736692996,0.45,4
+1089,Reservoir Dogs (1992),Crime|Mystery|Thriller,1992,106,4,93,0.023360997233609973,0.3674,7
+8874,Shaun of the Dead (2004),Comedy|Horror,2004,53,4,76,0.021941972469419726,0.608,6
+51540,Zodiac (2007),Crime|Drama|Thriller,2007,23,1,41,0.021169966336699663,0.4236,4
+51662,300 (2007),Action|Fantasy|War|IMAX,2007,38,3,80,0.020367546578675465,0.5491,3
+1635,"Ice Storm, The (1997)",Drama,1997,11,0,43,0.019703168572031693,0.2098,3
+457,"Fugitive, The (1993)",Thriller,1993,137,6,35,0.016899976668999766,0.4996,2
+1227,Once Upon a Time in America (1984),Crime|Drama,1984,12,0,18,0.0159478496594785,0.2963,4
+1079,"Fish Called Wanda, A (1988)",Comedy|Crime,1988,49,0,55,0.01590424290904243,0.6089,4
+55269,"Darjeeling Limited, The (2007)",Adventure|Comedy|Drama,2007,10,3,29,0.015837166283371663,0.6611,3
+2529,Planet of the Apes (1968),Action|Drama|Sci-Fi,1968,34,5,41,0.015588441155884411,0.602,4
+3,Grumpier Old Men (1995),Comedy|Romance,1995,18,2,6,0.015501783155017832,0.6111,3
+2985,RoboCop (1987),Action|Crime|Drama|Sci-Fi|Thriller,1987,33,5,33,0.015444288904442889,0.4004,5
+32587,Sin City (2005),Action|Crime|Film-Noir|Mystery|Thriller,2005,53,3,76,0.015341382528413825,0.6053,3
+4007,Wall Street (1987),Drama,1987,12,0,12,0.015333466653334666,0.6944,4
+2997,Being John Malkovich (1999),Comedy|Drama|Fantasy,1999,70,4,76,0.015278472152784722,0.5184,5
+2951,"Fistful of Dollars, A (Per un pugno di dollari) (1964)",Action|Western,1964,29,0,34,0.01494433889944339,0.6021,5
+3450,Grumpy Old Men (1993),Comedy,1993,12,2,16,0.01452340877023409,0.4922,4

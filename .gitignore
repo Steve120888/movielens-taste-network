@@ -1,0 +1,10 @@
+# raw MovieLens files are downloaded locally, not committed (see data/README.md)
+data/ml-latest-small/
+*.zip
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store

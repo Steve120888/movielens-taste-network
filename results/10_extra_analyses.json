@@ -1,0 +1,201 @@
+{
+ "era_test": {
+  "n": 1068,
+  "F": 123.74,
+  "p_F": 8.847876489124446e-133,
+  "eta_sq": 0.45,
+  "H": 680.92,
+  "p_H": 8.93452542159393e-143,
+  "median_year_by_comm": {
+   "0": 1984,
+   "1": 2011,
+   "2": 1991,
+   "3": 2004,
+   "4": 1997,
+   "5": 1989,
+   "6": 1994,
+   "7": 2001
+  },
+  "IQR_by_comm": {
+   "0": [
+    1965,
+    1995
+   ],
+   "1": [
+    2008,
+    2013
+   ],
+   "2": [
+    1983,
+    1998
+   ],
+   "3": [
+    2002,
+    2005
+   ],
+   "4": [
+    1990,
+    2001
+   ],
+   "5": [
+    1982,
+    1997
+   ],
+   "6": [
+    1993,
+    1995
+   ],
+   "7": [
+    1994,
+    2003
+   ]
+  },
+  "eta_sq_first_listed_genre": 0.045
+ },
+ "spearman_pop_btw": 0.251,
+ "bridge_persistence": {
+  "main (pos>=10, co>=3, J>0.2)": {
+   "n": 1097,
+   "Shawshank Redemption, The (1994)": {
+    "btw_rank": 237,
+    "deg_rank": 102
+   },
+   "Reservoir Dogs (1992)": {
+    "btw_rank": 4,
+    "deg_rank": 2
+   },
+   "Monty Python and the Holy Grail (1975)": {
+    "btw_rank": 3,
+    "deg_rank": 1
+   },
+   "Ferris Bueller's Day Off (1986)": {
+    "btw_rank": 1,
+    "deg_rank": 4
+   },
+   "Memento (2000)": {
+    "btw_rank": 472,
+    "deg_rank": 7
+   },
+   "Scarface (1983)": {
+    "btw_rank": 2,
+    "deg_rank": 31
+   }
+  },
+  "J>0.15": {
+   "n": 1179,
+   "Shawshank Redemption, The (1994)": {
+    "btw_rank": 742,
+    "deg_rank": 317
+   },
+   "Reservoir Dogs (1992)": {
+    "btw_rank": 10,
+    "deg_rank": 6
+   },
+   "Monty Python and the Holy Grail (1975)": {
+    "btw_rank": 15,
+    "deg_rank": 8
+   },
+   "Ferris Bueller's Day Off (1986)": {
+    "btw_rank": 2,
+    "deg_rank": 1
+   },
+   "Memento (2000)": {
+    "btw_rank": 685,
+    "deg_rank": 72
+   },
+   "Scarface (1983)": {
+    "btw_rank": 1,
+    "deg_rank": 3
+   }
+  },
+  "J>0.25": {
+   "n": 844,
+   "Shawshank Redemption, The (1994)": {
+    "btw_rank": 415,
+    "deg_rank": 50
+   },
+   "Reservoir Dogs (1992)": {
+    "btw_rank": 1,
+    "deg_rank": 1
+   },
+   "Monty Python and the Holy Grail (1975)": {
+    "btw_rank": 22,
+    "deg_rank": 11
+   },
+   "Ferris Bueller's Day Off (1986)": {
+    "btw_rank": 7,
+    "deg_rank": 44
+   },
+   "Memento (2000)": {
+    "btw_rank": 262,
+    "deg_rank": 14
+   },
+   "Scarface (1983)": {
+    "btw_rank": 17,
+    "deg_rank": 85
+   }
+  },
+  "co>=5": {
+   "n": 1078,
+   "Shawshank Redemption, The (1994)": {
+    "btw_rank": 235,
+    "deg_rank": 102
+   },
+   "Reservoir Dogs (1992)": {
+    "btw_rank": 5,
+    "deg_rank": 2
+   },
+   "Monty Python and the Holy Grail (1975)": {
+    "btw_rank": 3,
+    "deg_rank": 1
+   },
+   "Ferris Bueller's Day Off (1986)": {
+    "btw_rank": 1,
+    "deg_rank": 4
+   },
+   "Memento (2000)": {
+    "btw_rank": 439,
+    "deg_rank": 7
+   },
+   "Scarface (1983)": {
+    "btw_rank": 2,
+    "deg_rank": 31
+   }
+  },
+  "pos>=20": {
+   "n": 568,
+   "Shawshank Redemption, The (1994)": {
+    "btw_rank": 114,
+    "deg_rank": 88
+   },
+   "Reservoir Dogs (1992)": {
+    "btw_rank": 2,
+    "deg_rank": 2
+   },
+   "Monty Python and the Holy Grail (1975)": {
+    "btw_rank": 3,
+    "deg_rank": 1
+   },
+   "Ferris Bueller's Day Off (1986)": {
+    "btw_rank": 1,
+    "deg_rank": 4
+   },
+   "Memento (2000)": {
+    "btw_rank": 173,
+    "deg_rank": 7
+   },
+   "Scarface (1983)": {
+    "btw_rank": 4,
+    "deg_rank": 31
+   }
+  }
+ },
+ "versions": {
+  "python": "3.13.16",
+  "networkx": "3.7",
+  "pandas": "3.0.5",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1"
+ }
+}

@@ -1,0 +1,23 @@
+﻿role,Id,Label,Genres,ReleaseYear,PositiveRatingCount,Community,Degree,Betweenness,ParticipationCoef,CommunitiesTouched
+hub (top degree in community),1394,Raising Arizona (1987),Comedy,1987,41,0,58,0.014086924640869247,0.67,5
+hub (top degree in community),1674,Witness (1985),Drama|Romance|Thriller,1985,23,0,57,0.014466886644668867,0.1939,3
+hub (top degree in community),69122,"Hangover, The (2009)",Comedy|Crime,2009,41,1,69,0.009147418591474187,0.6108,3
+hub (top degree in community),112852,Guardians of the Galaxy (2014),Action|Adventure|Sci-Fi,2014,41,1,64,0.008094190580941905,0.2515,3
+hub (top degree in community),2918,Ferris Bueller's Day Off (1986),Comedy,1986,64,2,88,0.03256507682565077,0.5878,5
+hub (top degree in community),2797,Big (1988),Comedy|Drama|Fantasy|Romance,1988,56,2,47,0.009980668599806687,0.6084,4
+hub (top degree in community),51662,300 (2007),Action|Fantasy|War|IMAX,2007,38,3,80,0.020367546578675465,0.5491,3
+hub (top degree in community),32587,Sin City (2005),Action|Crime|Film-Noir|Mystery|Thriller,2005,53,3,76,0.015341382528413825,0.6053,3
+hub (top degree in community),1136,Monty Python and the Holy Grail (1975),Adventure|Comedy|Fantasy,1975,101,4,99,0.023669299736692996,0.45,4
+hub (top degree in community),1089,Reservoir Dogs (1992),Crime|Mystery|Thriller,1992,106,4,93,0.023360997233609973,0.3674,7
+hub (top degree in community),1954,Rocky (1976),Drama,1976,43,5,45,0.011197213611972135,0.7358,5
+hub (top degree in community),2529,Planet of the Apes (1968),Action|Drama|Sci-Fi,1968,34,5,41,0.015588441155884411,0.602,4
+hub (top degree in community),457,"Fugitive, The (1993)",Thriller,1993,137,6,35,0.016899976668999766,0.4996,2
+hub (top degree in community),364,"Lion King, The (1994)",Adventure|Animation|Children|Drama|Musical|IMAX,1994,115,6,26,0.006259374062593741,0.5355,3
+hub (top degree in community),1199,Brazil (1985),Fantasy|Sci-Fi,1985,43,7,35,0.00692264106922641,0.7184,6
+hub (top degree in community),4641,Ghost World (2001),Comedy|Drama,2001,16,7,23,0.010533668855336685,0.5974,4
+bridge (top betweenness overall),2918,Ferris Bueller's Day Off (1986),Comedy,1986,64,2,88,0.03256507682565077,0.5878,5
+bridge (top betweenness overall),4262,Scarface (1983),Action|Crime|Drama,1983,42,3,69,0.03214011932140119,0.6751,6
+bridge (top betweenness overall),1136,Monty Python and the Holy Grail (1975),Adventure|Comedy|Fantasy,1975,101,4,99,0.023669299736692996,0.45,4
+supplementary: high betweenness given degree,3,Grumpier Old Men (1995),Comedy|Romance,1995,18,2,6,0.015501783155017832,0.6111,3
+supplementary: high betweenness given degree,3916,Remember the Titans (2000),Drama,2000,23,3,7,0.009075759090757592,0.5714,3
+supplementary: high betweenness given degree,316,Stargate (1994),Action|Adventure|Sci-Fi,1994,53,6,5,0.004584541545845416,0.48,2

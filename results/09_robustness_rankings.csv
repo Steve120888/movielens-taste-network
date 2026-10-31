@@ -1,0 +1,5 @@
+﻿rule,common_nodes,Spearman_degree_vs_main,Top20_degree_overlap,n_comms,modularity,ARI_vs_main(common nodes),Spearman_btw_vs_main,Top20_btw_overlap
+[pos>=10] co>=3 & Jaccard>0.15,1097,0.922,11,6,0.457,0.53,0.756,13
+[pos>=10] co>=3 & Jaccard>0.25,844,0.863,14,49,0.6732,0.475,0.586,4
+[pos>=10] co>=5 & Jaccard>0.2,1078,0.986,20,17,0.5458,0.665,0.953,15
+[pos>=20] co>=3 & Jaccard>0.2,568,0.976,19,9,0.4558,0.483,0.806,10
