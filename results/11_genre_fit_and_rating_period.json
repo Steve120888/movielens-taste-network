@@ -1,0 +1,85 @@
+{
+ "genre_fit": {
+  "n_films": 1068,
+  "n_genres": 19,
+  "log2_n_genres": 4.25,
+  "release_year ~ all genre indicators": {
+   "R2": 0.171,
+   "adj_R2": 0.156,
+   "n_predictors": 19
+  },
+  "release_year ~ community": {
+   "R2": 0.45,
+   "adj_R2": 0.446,
+   "n_predictors": 7
+  },
+  "release_year ~ genres + community": {
+   "R2": 0.515,
+   "adj_R2": 0.503,
+   "n_predictors": 26
+  }
+ },
+ "rating_period_by_community": [
+  {
+   "community": 0,
+   "positive_ratings": 4917,
+   "median_rating_year": 2003.0,
+   "share_rated_by_2005": 0.63,
+   "share_rated_2015_or_later": 0.12
+  },
+  {
+   "community": 1,
+   "positive_ratings": 4105,
+   "median_rating_year": 2016.0,
+   "share_rated_by_2005": 0.02,
+   "share_rated_2015_or_later": 0.69
+  },
+  {
+   "community": 2,
+   "positive_ratings": 4017,
+   "median_rating_year": 2004.0,
+   "share_rated_by_2005": 0.56,
+   "share_rated_2015_or_later": 0.16
+  },
+  {
+   "community": 3,
+   "positive_ratings": 3307,
+   "median_rating_year": 2009.0,
+   "share_rated_by_2005": 0.2,
+   "share_rated_2015_or_later": 0.32
+  },
+  {
+   "community": 4,
+   "positive_ratings": 11871,
+   "median_rating_year": 2008.0,
+   "share_rated_by_2005": 0.38,
+   "share_rated_2015_or_later": 0.27
+  },
+  {
+   "community": 5,
+   "positive_ratings": 1965,
+   "median_rating_year": 2003.0,
+   "share_rated_by_2005": 0.62,
+   "share_rated_2015_or_later": 0.17
+  },
+  {
+   "community": 6,
+   "positive_ratings": 2901,
+   "median_rating_year": 1999.0,
+   "share_rated_by_2005": 0.74,
+   "share_rated_2015_or_later": 0.09
+  },
+  {
+   "community": 7,
+   "positive_ratings": 1001,
+   "median_rating_year": 2007.0,
+   "share_rated_by_2005": 0.36,
+   "share_rated_2015_or_later": 0.23
+  }
+ ],
+ "corr_release_year_vs_median_rating_year": 0.528,
+ "rating_year_range": [
+  1996,
+  2018
+ ]
+}
