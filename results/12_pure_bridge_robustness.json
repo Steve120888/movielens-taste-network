@@ -1,0 +1,168 @@
+{
+ "main (pos>=10, co>=3, J>0.2)": {
+  "n_nodes": 1097,
+  "Wall Street": {
+   "degree": 12,
+   "deg_rank": 488,
+   "btw_rank": 17,
+   "pc": 0.694,
+   "communities_touched": 4
+  },
+  "Grumpier Old Men": {
+   "degree": 6,
+   "deg_rank": 708,
+   "btw_rank": 14,
+   "pc": 0.611,
+   "communities_touched": 3
+  },
+  "Ferris Bueller's Day Off": {
+   "degree": 88,
+   "deg_rank": 4,
+   "btw_rank": 1,
+   "pc": 0.588,
+   "communities_touched": 5
+  },
+  "Scarface": {
+   "degree": 69,
+   "deg_rank": 31,
+   "btw_rank": 2,
+   "pc": 0.675,
+   "communities_touched": 6
+  },
+  "Memento": {
+   "degree": 81,
+   "deg_rank": 7,
+   "btw_rank": 472,
+   "pc": 0.072,
+   "communities_touched": 4
+  }
+ },
+ "J>0.15": {
+  "n_nodes": 1179,
+  "Wall Street": {
+   "degree": 71,
+   "deg_rank": 360,
+   "btw_rank": 3,
+   "pc": 0.689,
+   "communities_touched": 5
+  },
+  "Grumpier Old Men": {
+   "degree": 15,
+   "deg_rank": 957,
+   "btw_rank": 72,
+   "pc": 0.444,
+   "communities_touched": 2
+  },
+  "Ferris Bueller's Day Off": {
+   "degree": 228,
+   "deg_rank": 1,
+   "btw_rank": 2,
+   "pc": 0.655,
+   "communities_touched": 5
+  },
+  "Scarface": {
+   "degree": 217,
+   "deg_rank": 3,
+   "btw_rank": 1,
+   "pc": 0.634,
+   "communities_touched": 5
+  },
+  "Memento": {
+   "degree": 144,
+   "deg_rank": 72,
+   "btw_rank": 685,
+   "pc": 0.327,
+   "communities_touched": 4
+  }
+ },
+ "J>0.25": {
+  "n_nodes": 844,
+  "Wall Street": "not in network",
+  "Grumpier Old Men": "not in network",
+  "Ferris Bueller's Day Off": {
+   "degree": 22,
+   "deg_rank": 44,
+   "btw_rank": 7,
+   "pc": 0.616,
+   "communities_touched": 4
+  },
+  "Scarface": {
+   "degree": 15,
+   "deg_rank": 85,
+   "btw_rank": 17,
+   "pc": 0.667,
+   "communities_touched": 4
+  },
+  "Memento": {
+   "degree": 32,
+   "deg_rank": 14,
+   "btw_rank": 262,
+   "pc": 0.486,
+   "communities_touched": 3
+  }
+ },
+ "co>=5": {
+  "n_nodes": 1078,
+  "Wall Street": {
+   "degree": 8,
+   "deg_rank": 587,
+   "btw_rank": 86,
+   "pc": 0.594,
+   "communities_touched": 3
+  },
+  "Grumpier Old Men": {
+   "degree": 6,
+   "deg_rank": 669,
+   "btw_rank": 24,
+   "pc": 0.611,
+   "communities_touched": 3
+  },
+  "Ferris Bueller's Day Off": {
+   "degree": 88,
+   "deg_rank": 4,
+   "btw_rank": 1,
+   "pc": 0.634,
+   "communities_touched": 5
+  },
+  "Scarface": {
+   "degree": 69,
+   "deg_rank": 31,
+   "btw_rank": 2,
+   "pc": 0.657,
+   "communities_touched": 5
+  },
+  "Memento": {
+   "degree": 81,
+   "deg_rank": 7,
+   "btw_rank": 439,
+   "pc": 0.413,
+   "communities_touched": 3
+  }
+ },
+ "pos>=20": {
+  "n_nodes": 568,
+  "Wall Street": "not in network",
+  "Grumpier Old Men": "not in network",
+  "Ferris Bueller's Day Off": {
+   "degree": 88,
+   "deg_rank": 4,
+   "btw_rank": 1,
+   "pc": 0.671,
+   "communities_touched": 5
+  },
+  "Scarface": {
+   "degree": 68,
+   "deg_rank": 31,
+   "btw_rank": 4,
+   "pc": 0.649,
+   "communities_touched": 5
+  },
+  "Memento": {
+   "degree": 81,
+   "deg_rank": 7,
+   "btw_rank": 173,
+   "pc": 0.46,
+   "communities_touched": 5
+  }
+ }
+}

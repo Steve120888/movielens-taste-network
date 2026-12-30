@@ -22,7 +22,7 @@ Final network: **1,097 films, 9,432 ties, density 0.016**; largest component 1,0
 
 ## Findings
 
-**Communities follow era and audience culture, not genre.** Louvain finds 16 communities (modularity 0.56). Every major community mixes many genres (entropy 3.3–3.7 bits). For each of the ten largest genres, the community holding most of its films holds only 21–30% of them. Community membership explains **45%** of the variance in release year; a film's first-listed genre explains **4.5%**.
+**Communities follow era and audience culture, not genre.** Louvain finds 16 communities (modularity 0.56). Every major community mixes many genres (entropy 3.3–3.7 bits). For each of the ten largest genres, the community holding most of its films holds only 21–30% of them. Community membership explains **45%** of the variance in release year; indicators for all of a film's genres together explain **17%** (adjusted R² 0.16), and the first-listed genre alone 4.5%.
 
 ![Genre concentration](figures/fig2_genre_concentration.png)
 
@@ -32,14 +32,22 @@ Final network: **1,097 films, 9,432 ties, density 0.016**; largest component 1,0
 |---|---|---|---|
 | Pure hub | Memento | 7 | 472 |
 | Hub and bridge | Ferris Bueller's Day Off | 4 | 1 |
-| Pure bridge | Scarface | 31 | 2 |
+| Hub and bridge | Scarface (top 3% in degree) | 31 | 2 |
+| Pure bridge | Wall Street (12 ties) | 488 | 17 |
 | Popular, not a bridge | The Shawshank Redemption (most-liked film) | 102 | 237 |
 
-Betweenness correlates with popularity at only Spearman ρ = 0.25.
+Roles were assigned by inspecting the two ranks, not by a fixed cutoff. Betweenness correlates with popularity at only Spearman ρ = 0.25.
 
 ![Popularity vs betweenness](figures/fig3_popularity_vs_betweenness.png)
 
-**Robustness.** Degree rankings are stable across thresholds (ρ 0.86–0.99). The top-20 betweenness list is more sensitive (4–15 of 20 films in common with the main rule). Two case films hold under every rule: Ferris Bueller's Day Off stays in the top 7 bridges, and The Shawshank Redemption never enters the top 100. The other two depend partly on the threshold: at Jaccard > 0.15, Scarface rises from 31st to 3rd in degree, so it is no longer a pure bridge, and Memento falls from 7th to 72nd, so it is no longer a top hub.
+**Caveat: rating period.** Communities may partly reflect *when* films were rated, not only what viewers like. 74% of the positive ratings in C6 (1990s mainstream hits) were made by 2005, against 38% in C4 (cinephile classics), although both hold films from the 1990s; release year and rating year correlate at r = 0.53. Rebuilding the network within fixed time windows is the natural next check. See `results/11_genre_fit_and_rating_period.json`.
+
+**Robustness.** Everything was re-run under four alternative rules.
+
+- **Stable:** degree rankings (ρ 0.86–0.99). Ferris Bueller's Day Off stays in the top 7 for betweenness and Scarface in the top 17 under every rule, and The Shawshank Redemption never enters the top 100.
+- **Sensitive:** the bridge list as a whole (4–15 of the top 20 in common with the main rule), and pure bridges most of all. Wall Street ranges from 3rd to 86th in betweenness and drops out of the network under two of the four rules. Exact degree ranks can also move: at Jaccard > 0.15, Memento falls from 7th to 72nd.
+
+Claims about individual bridge films should therefore be read with caution; the overall pattern, that bridging is only weakly tied to popularity, is the main result. See `results/12_pure_bridge_robustness.json`.
 
 ## Repository layout
 
@@ -48,6 +56,8 @@ src/
   sna_pipeline.py     # projection, pruning, communities, centrality, robustness
   plot_network.py     # Figure 1
   extra_analyses.py   # era test, Figures 2–3, case-film robustness
+  genre_fit_and_rating_period.py  # genre vs community fit, rating-period check
+  pure_bridge_robustness.py       # pure bridges under each alternative rule
 results/              # CSV/JSON outputs, incl. Gephi node and edge lists
 figures/              # PNG figures
 data/README.md        # how to download the dataset (raw files not committed)

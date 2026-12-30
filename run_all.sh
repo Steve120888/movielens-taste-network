@@ -13,4 +13,6 @@ fi
 python src/sna_pipeline.py   "$DATA" results
 python src/plot_network.py   results figures
 python src/extra_analyses.py "$DATA" results figures
+python src/genre_fit_and_rating_period.py "$DATA" results
+python src/pure_bridge_robustness.py "$DATA" results
 echo "Done: results/ and figures/ updated."
