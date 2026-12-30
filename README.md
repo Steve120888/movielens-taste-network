@@ -39,7 +39,7 @@ Betweenness correlates with popularity at only Spearman ρ = 0.25.
 
 ![Popularity vs betweenness](figures/fig3_popularity_vs_betweenness.png)
 
-**Robustness.** Degree rankings are stable across thresholds (ρ 0.86–0.99). The top-20 betweenness list is more sensitive, but the case films keep their roles: Ferris Bueller's Day Off stays in the top 7 bridges under every rule, and The Shawshank Redemption never enters the top 100.
+**Robustness.** Degree rankings are stable across thresholds (ρ 0.86–0.99). The top-20 betweenness list is more sensitive (4–15 of 20 films in common with the main rule). Two case films hold under every rule: Ferris Bueller's Day Off stays in the top 7 bridges, and The Shawshank Redemption never enters the top 100. The other two depend partly on the threshold: at Jaccard > 0.15, Scarface rises from 31st to 3rd in degree, so it is no longer a pure bridge, and Memento falls from 7th to 72nd, so it is no longer a top hub.
 
 ## Repository layout
 
